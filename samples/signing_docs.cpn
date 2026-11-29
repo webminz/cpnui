@@ -1,421 +1,1303 @@
 <?xml version="1.0" encoding="iso-8859-1"?>
 <!DOCTYPE workspaceElements PUBLIC "-//CPN//DTD CPNXML 1.0//EN" "http://cpntools.org/DTD/6/cpn.dtd">
+
 <workspaceElements>
-<generator tool="CPN Editor" version="1.0.0" format="6"/>
-<cpnet>
-<globbox>
-<color id="ID1">
-<!-- cpn-editor:colour=#06b6d4 -->
-<id>Doc</id>
-<string/>
-<layout>colset Doc = string;</layout>
-</color>
-<color id="ID2">
-<!-- cpn-editor:colour=#ef4444 -->
-<id>Person</id>
-<string/>
-<layout>colset Person = string;</layout>
-</color>
-<color id="ID3">
-<!-- cpn-editor:colour=#ec4899 -->
-<id>Signatures</id>
-<list><id>Person</id></list>
-<layout>colset Signatures = list Person;</layout>
-</color>
-<color id="ID4">
-<!-- cpn-editor:colour=#14b8a6 -->
-<id>SignedDoc</id>
-<product><id>Doc</id><id>Signatures</id></product>
-<layout>colset SignedDoc = product Doc * Signatures;</layout>
-</color>
-<color id="ID5">
-<!-- cpn-editor:colour=#6b7280 -->
-<id>BlackToken</id>
-<unit/>
-<layout>colset BlackToken = unit;</layout>
-</color>
-<var id="ID6">
-<type><id>Doc</id></type>
-<id>d</id>
-<layout>var d: Doc;</layout>
-</var>
-<var id="ID7">
-<type><id>Person</id></type>
-<id>p</id>
-<layout>var p: Person;</layout>
-</var>
-<var id="ID8">
-<type><id>Signatures</id></type>
-<id>s</id>
-<layout>var s: Signatures;</layout>
-</var>
-<ml id="ID9">
-fun notin(p: Person, s: Signatures) = if s = [] then true else
-<layout>fun notin(p: Person, s: Signatures) = if s = [] then true else</layout>
-</ml>
-<ml id="ID10">
-if (hd s) = p then false else notin(p, tl s);
-<layout>if (hd s) = p then false else notin(p, tl s);</layout>
-</ml>
-<ml id="ID11">
-fun count(s:Signatures) = if s = [] then 0 else count(tl s);
-<layout>fun count(s:Signatures) = if s = [] then 0 else count(tl s);</layout>
-</ml>
-</globbox>
-<page id="ID55">
-<pageattr name="Page 1"/>
-<place id="ID14">
-<posattr x="420" y="-200"/>
-<fillattr colour="White" pattern="" filled="false"/>
-<lineattr colour="Black" thick="1" type="solid"/>
-<textattr colour="Black" bold="false"/>
-<text>person</text>
-<ellipse w="60.000000" h="20.000000"/>
-<type id="ID12">
-<posattr x="456.000000" y="-190.000000"/>
-<fillattr colour="White" pattern="Solid" filled="false"/>
-<lineattr colour="Black" thick="0" type="Solid"/>
-<textattr colour="Black" bold="false"/>
-<text>Person</text>
-</type>
-<initmark id="ID13">
-<posattr x="456.000000" y="-210.000000"/>
-<fillattr colour="White" pattern="Solid" filled="false"/>
-<lineattr colour="Black" thick="0" type="Solid"/>
-<textattr colour="Black" bold="false"/>
-<text>1`&quot;Time&quot;++1`&quot;Sue&quot;++1`&quot;Clare&quot;++1`&quot;John&quot;</text>
-</initmark>
-</place>
-<place id="ID16">
-<posattr x="400" y="-400"/>
-<fillattr colour="White" pattern="" filled="false"/>
-<lineattr colour="Black" thick="1" type="solid"/>
-<textattr colour="Black" bold="false"/>
-<text>unsigned_doc</text>
-<ellipse w="60.000000" h="20.000000"/>
-<type id="ID15">
-<posattr x="436.000000" y="-390.000000"/>
-<fillattr colour="White" pattern="Solid" filled="false"/>
-<lineattr colour="Black" thick="0" type="Solid"/>
-<textattr colour="Black" bold="false"/>
-<text>Doc</text>
-</type>
-
-</place>
-<place id="ID18">
-<posattr x="700" y="-400"/>
-<fillattr colour="White" pattern="" filled="false"/>
-<lineattr colour="Black" thick="1" type="solid"/>
-<textattr colour="Black" bold="false"/>
-<text>pile</text>
-<ellipse w="60.000000" h="20.000000"/>
-<type id="ID17">
-<posattr x="736.000000" y="-390.000000"/>
-<fillattr colour="White" pattern="Solid" filled="false"/>
-<lineattr colour="Black" thick="0" type="Solid"/>
-<textattr colour="Black" bold="false"/>
-<text>SignedDoc</text>
-</type>
-
-</place>
-<place id="ID20">
-<posattr x="1040" y="-400"/>
-<fillattr colour="White" pattern="" filled="false"/>
-<lineattr colour="Black" thick="1" type="solid"/>
-<textattr colour="Black" bold="false"/>
-<text>signeed_doc</text>
-<ellipse w="60.000000" h="20.000000"/>
-<type id="ID19">
-<posattr x="1076.000000" y="-390.000000"/>
-<fillattr colour="White" pattern="Solid" filled="false"/>
-<lineattr colour="Black" thick="0" type="Solid"/>
-<textattr colour="Black" bold="false"/>
-<text>SignedDoc</text>
-</type>
-
-</place>
-<place id="ID23">
-<posattr x="700" y="-580"/>
-<fillattr colour="White" pattern="" filled="false"/>
-<lineattr colour="Black" thick="1" type="solid"/>
-<textattr colour="Black" bold="false"/>
-<text>free</text>
-<ellipse w="60.000000" h="20.000000"/>
-<type id="ID21">
-<posattr x="736.000000" y="-570.000000"/>
-<fillattr colour="White" pattern="Solid" filled="false"/>
-<lineattr colour="Black" thick="0" type="Solid"/>
-<textattr colour="Black" bold="false"/>
-<text>BlackToken</text>
-</type>
-<initmark id="ID22">
-<posattr x="736.000000" y="-590.000000"/>
-<fillattr colour="White" pattern="Solid" filled="false"/>
-<lineattr colour="Black" thick="0" type="Solid"/>
-<textattr colour="Black" bold="false"/>
-<text>5`()</text>
-</initmark>
-</place>
-<trans id="ID25">
-<posattr x="700" y="-200"/>
-<fillattr colour="White" pattern="" filled="false"/>
-<lineattr colour="Black" thick="1" type="solid"/>
-<textattr colour="Black" bold="false"/>
-<text>sign</text>
-<box w="40.000000" h="20.000000"/>
-<cond id="ID24">
-<posattr x="674.000000" y="-190.000000"/>
-<fillattr colour="White" pattern="Solid" filled="false"/>
-<lineattr colour="Black" thick="0" type="Solid"/>
-<textattr colour="Black" bold="false"/>
-<text>count(s) &lt; 3 andalso notin(p,s)</text>
-</cond>
-
-</trans>
-<trans id="ID26">
-<posattr x="540" y="-400"/>
-<fillattr colour="White" pattern="" filled="false"/>
-<lineattr colour="Black" thick="1" type="solid"/>
-<textattr colour="Black" bold="false"/>
-<text>accept</text>
-<box w="40.000000" h="20.000000"/>
-
-
-</trans>
-<trans id="ID28">
-<posattr x="900" y="-400"/>
-<fillattr colour="White" pattern="" filled="false"/>
-<lineattr colour="Black" thick="1" type="solid"/>
-<textattr colour="Black" bold="false"/>
-<text>release</text>
-<box w="40.000000" h="20.000000"/>
-<cond id="ID27">
-<posattr x="874.000000" y="-390.000000"/>
-<fillattr colour="White" pattern="Solid" filled="false"/>
-<lineattr colour="Black" thick="0" type="Solid"/>
-<textattr colour="Black" bold="false"/>
-<text>count(s)&gt;=3</text>
-</cond>
-
-</trans>
-<arc id="ID31" orientation="PtoT">
-<posattr x="0.000000" y="0.000000"/>
-<fillattr colour="White" pattern="" filled="false"/>
-<lineattr colour="Black" thick="1" type="solid"/>
-<textattr colour="Black" bold="false"/>
-<arrowattr headsize="1.200000" currentcyckle="2"/>
-<transend idref="ID25"/>
-<placeend idref="ID14"/>
-<bendpoint id="ID29" serial="1">
-<posattr x="580" y="-260"/>
-<fillattr colour="White" pattern="Solid" filled="false"/>
-<lineattr colour="Black" thick="0" type="Solid"/>
-<textattr colour="Black" bold="false"/>
-<text></text>
-</bendpoint>
-<annot id="ID30">
-<posattr x="640.000000" y="-216.000000"/>
-<fillattr colour="White" pattern="Solid" filled="false"/>
-<lineattr colour="Black" thick="0" type="Solid"/>
-<textattr colour="Black" bold="false"/>
-<text>p</text>
-</annot>
-</arc>
-<arc id="ID34" orientation="TtoP">
-<posattr x="0.000000" y="0.000000"/>
-<fillattr colour="White" pattern="" filled="false"/>
-<lineattr colour="Black" thick="1" type="solid"/>
-<textattr colour="Black" bold="false"/>
-<arrowattr headsize="1.200000" currentcyckle="2"/>
-<transend idref="ID25"/>
-<placeend idref="ID14"/>
-<bendpoint id="ID32" serial="1">
-<posattr x="580" y="-120"/>
-<fillattr colour="White" pattern="Solid" filled="false"/>
-<lineattr colour="Black" thick="0" type="Solid"/>
-<textattr colour="Black" bold="false"/>
-<text></text>
-</bendpoint>
-<annot id="ID33">
-<posattr x="500.000000" y="-146.000000"/>
-<fillattr colour="White" pattern="Solid" filled="false"/>
-<lineattr colour="Black" thick="0" type="Solid"/>
-<textattr colour="Black" bold="false"/>
-<text>p</text>
-</annot>
-</arc>
-<arc id="ID37" orientation="TtoP">
-<posattr x="0.000000" y="0.000000"/>
-<fillattr colour="White" pattern="" filled="false"/>
-<lineattr colour="Black" thick="1" type="solid"/>
-<textattr colour="Black" bold="false"/>
-<arrowattr headsize="1.200000" currentcyckle="2"/>
-<transend idref="ID25"/>
-<placeend idref="ID18"/>
-<bendpoint id="ID35" serial="1">
-<posattr x="740" y="-300"/>
-<fillattr colour="White" pattern="Solid" filled="false"/>
-<lineattr colour="Black" thick="0" type="Solid"/>
-<textattr colour="Black" bold="false"/>
-<text></text>
-</bendpoint>
-<annot id="ID36">
-<posattr x="720.000000" y="-336.000000"/>
-<fillattr colour="White" pattern="Solid" filled="false"/>
-<lineattr colour="Black" thick="0" type="Solid"/>
-<textattr colour="Black" bold="false"/>
-<text>(d,p::s)</text>
-</annot>
-</arc>
-<arc id="ID40" orientation="PtoT">
-<posattr x="0.000000" y="0.000000"/>
-<fillattr colour="White" pattern="" filled="false"/>
-<lineattr colour="Black" thick="1" type="solid"/>
-<textattr colour="Black" bold="false"/>
-<arrowattr headsize="1.200000" currentcyckle="2"/>
-<transend idref="ID25"/>
-<placeend idref="ID18"/>
-<bendpoint id="ID38" serial="1">
-<posattr x="660" y="-300"/>
-<fillattr colour="White" pattern="Solid" filled="false"/>
-<lineattr colour="Black" thick="0" type="Solid"/>
-<textattr colour="Black" bold="false"/>
-<text></text>
-</bendpoint>
-<annot id="ID39">
-<posattr x="680.000000" y="-236.000000"/>
-<fillattr colour="White" pattern="Solid" filled="false"/>
-<lineattr colour="Black" thick="0" type="Solid"/>
-<textattr colour="Black" bold="false"/>
-<text>(d,s)</text>
-</annot>
-</arc>
-<arc id="ID42" orientation="TtoP">
-<posattr x="0.000000" y="0.000000"/>
-<fillattr colour="White" pattern="" filled="false"/>
-<lineattr colour="Black" thick="1" type="solid"/>
-<textattr colour="Black" bold="false"/>
-<arrowattr headsize="1.200000" currentcyckle="2"/>
-<transend idref="ID26"/>
-<placeend idref="ID18"/>
-<annot id="ID41">
-<posattr x="620.000000" y="-386.000000"/>
-<fillattr colour="White" pattern="Solid" filled="false"/>
-<lineattr colour="Black" thick="0" type="Solid"/>
-<textattr colour="Black" bold="false"/>
-<text>(d,[])</text>
-</annot>
-</arc>
-<arc id="ID44" orientation="PtoT">
-<posattr x="0.000000" y="0.000000"/>
-<fillattr colour="White" pattern="" filled="false"/>
-<lineattr colour="Black" thick="1" type="solid"/>
-<textattr colour="Black" bold="false"/>
-<arrowattr headsize="1.200000" currentcyckle="2"/>
-<transend idref="ID26"/>
-<placeend idref="ID16"/>
-<annot id="ID43">
-<posattr x="470.000000" y="-386.000000"/>
-<fillattr colour="White" pattern="Solid" filled="false"/>
-<lineattr colour="Black" thick="0" type="Solid"/>
-<textattr colour="Black" bold="false"/>
-<text>d</text>
-</annot>
-</arc>
-<arc id="ID47" orientation="PtoT">
-<posattr x="0.000000" y="0.000000"/>
-<fillattr colour="White" pattern="" filled="false"/>
-<lineattr colour="Black" thick="1" type="solid"/>
-<textattr colour="Black" bold="false"/>
-<arrowattr headsize="1.200000" currentcyckle="2"/>
-<transend idref="ID26"/>
-<placeend idref="ID23"/>
-<bendpoint id="ID45" serial="1">
-<posattr x="540" y="-580"/>
-<fillattr colour="White" pattern="Solid" filled="false"/>
-<lineattr colour="Black" thick="0" type="Solid"/>
-<textattr colour="Black" bold="false"/>
-<text></text>
-</bendpoint>
-<annot id="ID46">
-<posattr x="540.000000" y="-476.000000"/>
-<fillattr colour="White" pattern="Solid" filled="false"/>
-<lineattr colour="Black" thick="0" type="Solid"/>
-<textattr colour="Black" bold="false"/>
-<text>()</text>
-</annot>
-</arc>
-<arc id="ID49" orientation="PtoT">
-<posattr x="0.000000" y="0.000000"/>
-<fillattr colour="White" pattern="" filled="false"/>
-<lineattr colour="Black" thick="1" type="solid"/>
-<textattr colour="Black" bold="false"/>
-<arrowattr headsize="1.200000" currentcyckle="2"/>
-<transend idref="ID28"/>
-<placeend idref="ID18"/>
-<annot id="ID48">
-<posattr x="800.000000" y="-386.000000"/>
-<fillattr colour="White" pattern="Solid" filled="false"/>
-<lineattr colour="Black" thick="0" type="Solid"/>
-<textattr colour="Black" bold="false"/>
-<text>(d,s)</text>
-</annot>
-</arc>
-<arc id="ID52" orientation="TtoP">
-<posattr x="0.000000" y="0.000000"/>
-<fillattr colour="White" pattern="" filled="false"/>
-<lineattr colour="Black" thick="1" type="solid"/>
-<textattr colour="Black" bold="false"/>
-<arrowattr headsize="1.200000" currentcyckle="2"/>
-<transend idref="ID28"/>
-<placeend idref="ID23"/>
-<bendpoint id="ID50" serial="1">
-<posattr x="900" y="-580"/>
-<fillattr colour="White" pattern="Solid" filled="false"/>
-<lineattr colour="Black" thick="0" type="Solid"/>
-<textattr colour="Black" bold="false"/>
-<text></text>
-</bendpoint>
-<annot id="ID51">
-<posattr x="800.000000" y="-566.000000"/>
-<fillattr colour="White" pattern="Solid" filled="false"/>
-<lineattr colour="Black" thick="0" type="Solid"/>
-<textattr colour="Black" bold="false"/>
-<text>()</text>
-</annot>
-</arc>
-<arc id="ID54" orientation="TtoP">
-<posattr x="0.000000" y="0.000000"/>
-<fillattr colour="White" pattern="" filled="false"/>
-<lineattr colour="Black" thick="1" type="solid"/>
-<textattr colour="Black" bold="false"/>
-<arrowattr headsize="1.200000" currentcyckle="2"/>
-<transend idref="ID28"/>
-<placeend idref="ID20"/>
-<annot id="ID53">
-<posattr x="970.000000" y="-386.000000"/>
-<fillattr colour="White" pattern="Solid" filled="false"/>
-<lineattr colour="Black" thick="0" type="Solid"/>
-<textattr colour="Black" bold="false"/>
-<text>(d,s)</text>
-</annot>
-</arc>
-</page>
-<instances>
-<instance id="ID56" page="ID55"/>
-</instances>
-<options/>
-<binders>
-<cpnbinder id="ID58" x="0" y="0" width="1200" height="700">
-<sheets>
-<cpnsheet id="ID57" panx="0.000000" pany="0.000000" zoom="1.000000" instance="ID56">
-<zorder><position value="0"/></zorder>
-</cpnsheet>
-</sheets>
-<zorder><position value="0"/></zorder>
-</cpnbinder>
-</binders>
-<monitorblock name="Monitors"/>
-<IndexNode expanded="true"/>
-</cpnet>
+  <generator tool="CPN Tools"
+             version="4.0.1"
+             format="6"/>
+  <cpnet>
+    <globbox>
+      <color id="ID1">
+        <id>Doc</id>
+        <string/>
+        <layout>colset Doc = string;</layout>
+      </color>
+      <color id="ID2">
+        <id>Person</id>
+        <string/>
+        <layout>colset Person = string;</layout>
+      </color>
+      <color id="ID3">
+        <id>Signatures</id>
+        <list>
+          <id>Person</id>
+        </list>
+        <layout>colset Signatures = list Person;</layout>
+      </color>
+      <color id="ID4">
+        <id>SignedDoc</id>
+        <product>
+          <id>Doc</id>
+          <id>Signatures</id>
+        </product>
+        <layout>colset SignedDoc = product Doc * Signatures;</layout>
+      </color>
+      <color id="ID5">
+        <id>BlackToken</id>
+        <unit/>
+        <layout>colset BlackToken = unit;</layout>
+      </color>
+      <var id="ID6">
+        <type>
+          <id>Doc</id>
+        </type>
+        <id>d</id>
+        <layout>var d: Doc;</layout>
+      </var>
+      <var id="ID7">
+        <type>
+          <id>Person</id>
+        </type>
+        <id>p</id>
+        <layout>var p: Person;</layout>
+      </var>
+      <var id="ID8">
+        <type>
+          <id>Signatures</id>
+        </type>
+        <id>s</id>
+        <layout>var s: Signatures;</layout>
+      </var>
+      <ml id="ID9">fun notin(p: Person, s: Signatures) = if s = [] then true else if (hd s) = p then false else notin(p, tl s)
+        <layout>fun notin(p: Person, s: Signatures) = if s = [] then true else if (hd s) = p then false else notin(p, tl s)</layout>
+      </ml>
+      <ml id="ID11">fun count(s:Signatures) = if s = [] then 0 else count(tl s) + 1;
+        <layout>fun count(s:Signatures) = if s = [] then 0 else count(tl s) + 1;</layout>
+      </ml>
+    </globbox>
+    <page id="ID55">
+      <pageattr name="Page 1"/>
+      <place id="ID14">
+        <posattr x="420.000000"
+                 y="-200.000000"/>
+        <fillattr colour="White"
+                  pattern=""
+                  filled="false"/>
+        <lineattr colour="Black"
+                  thick="1"
+                  type="solid"/>
+        <textattr colour="Black"
+                  bold="false"/>
+        <text>person</text>
+        <ellipse w="60.000000"
+                 h="20.000000"/>
+        <token x="0.000000"
+               y="0.000000"/>
+        <marking x="0.000000"
+                 y="0.000000"
+                 hidden="false">
+          <snap snap_id="0"
+                anchor.horizontal="0"
+                anchor.vertical="0"/>
+        </marking>
+        <type id="ID12">
+          <posattr x="456.000000"
+                   y="-190.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1">Person</text>
+        </type>
+        <initmark id="ID13">
+          <posattr x="449.000000"
+                   y="-238.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1">1`&quot;Time&quot;++1`&quot;Sue&quot;++1`&quot;Clare&quot;++1`&quot;John&quot;</text>
+        </initmark>
+      </place>
+      <place id="ID16">
+        <posattr x="393.000000"
+                 y="-400.000000"/>
+        <fillattr colour="White"
+                  pattern=""
+                  filled="false"/>
+        <lineattr colour="Black"
+                  thick="1"
+                  type="solid"/>
+        <textattr colour="Black"
+                  bold="false"/>
+        <text>unsigned_doc</text>
+        <ellipse w="60.000000"
+                 h="20.000000"/>
+        <token x="0.000000"
+               y="0.000000"/>
+        <marking x="-14.000000"
+                 y="-13.000000"
+                 hidden="false">
+          <snap snap_id="5"
+                anchor.horizontal="2"
+                anchor.vertical="1"/>
+        </marking>
+        <type id="ID15">
+          <posattr x="428.500000"
+                   y="-416.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1">Doc</text>
+        </type>
+        <initmark id="ID1412853558">
+          <posattr x="456.000000"
+                   y="-357.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1">1`&quot;Doc A&quot;++1`&quot;Doc B&quot;++1`&quot;Doc C&quot;</text>
+        </initmark>
+      </place>
+      <place id="ID18">
+        <posattr x="700.000000"
+                 y="-400.000000"/>
+        <fillattr colour="White"
+                  pattern=""
+                  filled="false"/>
+        <lineattr colour="Black"
+                  thick="1"
+                  type="solid"/>
+        <textattr colour="Black"
+                  bold="false"/>
+        <text>pile</text>
+        <ellipse w="60.000000"
+                 h="20.000000"/>
+        <token x="0.000000"
+               y="0.000000"/>
+        <marking x="0.000000"
+                 y="0.000000"
+                 hidden="false">
+          <snap snap_id="0"
+                anchor.horizontal="0"
+                anchor.vertical="0"/>
+        </marking>
+        <type id="ID17">
+          <posattr x="733.000000"
+                   y="-393.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1">SignedDoc</text>
+        </type>
+        <initmark id="ID1412853559">
+          <posattr x="756.000000"
+                   y="-383.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1"/>
+        </initmark>
+      </place>
+      <place id="ID20">
+        <posattr x="1040.000000"
+                 y="-400.000000"/>
+        <fillattr colour="White"
+                  pattern=""
+                  filled="false"/>
+        <lineattr colour="Black"
+                  thick="1"
+                  type="solid"/>
+        <textattr colour="Black"
+                  bold="false"/>
+        <text>signeed_doc</text>
+        <ellipse w="60.000000"
+                 h="20.000000"/>
+        <token x="0.000000"
+               y="0.000000"/>
+        <marking x="0.000000"
+                 y="0.000000"
+                 hidden="false">
+          <snap snap_id="0"
+                anchor.horizontal="0"
+                anchor.vertical="0"/>
+        </marking>
+        <type id="ID19">
+          <posattr x="1097.000000"
+                   y="-383.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1">SignedDoc</text>
+        </type>
+        <initmark id="ID1412853560">
+          <posattr x="1096.000000"
+                   y="-383.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1"/>
+        </initmark>
+      </place>
+      <place id="ID23">
+        <posattr x="700.000000"
+                 y="-580.000000"/>
+        <fillattr colour="White"
+                  pattern=""
+                  filled="false"/>
+        <lineattr colour="Black"
+                  thick="1"
+                  type="solid"/>
+        <textattr colour="Black"
+                  bold="false"/>
+        <text>free</text>
+        <ellipse w="60.000000"
+                 h="20.000000"/>
+        <token x="0.000000"
+               y="0.000000"/>
+        <marking x="0.000000"
+                 y="0.000000"
+                 hidden="false">
+          <snap snap_id="0"
+                anchor.horizontal="0"
+                anchor.vertical="0"/>
+        </marking>
+        <type id="ID21">
+          <posattr x="735.000000"
+                   y="-573.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1">BlackToken</text>
+        </type>
+        <initmark id="ID22">
+          <posattr x="737.000000"
+                   y="-596.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1">5`()</text>
+        </initmark>
+      </place>
+      <trans id="ID25"
+             explicit="false">
+        <posattr x="700.000000"
+                 y="-200.000000"/>
+        <fillattr colour="White"
+                  pattern=""
+                  filled="false"/>
+        <lineattr colour="Black"
+                  thick="1"
+                  type="solid"/>
+        <textattr colour="Black"
+                  bold="false"/>
+        <text>sign</text>
+        <box w="40.000000"
+             h="20.000000"/>
+        <binding x="7.200000"
+                 y="-3.000000"/>
+        <cond id="ID24">
+          <posattr x="741.000000"
+                   y="-131.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1">count(s) &lt; 3 andalso notin(p,s)</text>
+        </cond>
+        <time id="ID1412853561">
+          <posattr x="734.500000"
+                   y="-179.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1"/>
+        </time>
+        <code id="ID1412853562">
+          <posattr x="754.500000"
+                   y="-242.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1"/>
+        </code>
+        <priority id="ID1412853564">
+          <posattr x="642.000000"
+                   y="-207.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1"/>
+        </priority>
+      </trans>
+      <trans id="ID26"
+             explicit="false">
+        <posattr x="540.000000"
+                 y="-400.000000"/>
+        <fillattr colour="White"
+                  pattern=""
+                  filled="false"/>
+        <lineattr colour="Black"
+                  thick="1"
+                  type="solid"/>
+        <textattr colour="Black"
+                  bold="false"/>
+        <text>accept</text>
+        <box w="40.000000"
+             h="20.000000"/>
+        <binding x="7.200000"
+                 y="-3.000000"/>
+        <cond id="ID1412853567">
+          <posattr x="511.000000"
+                   y="-379.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1"/>
+        </cond>
+        <time id="ID1412853565">
+          <posattr x="574.500000"
+                   y="-379.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1"/>
+        </time>
+        <code id="ID1412853566">
+          <posattr x="594.500000"
+                   y="-442.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1"/>
+        </code>
+        <priority id="ID1412853569">
+          <posattr x="482.000000"
+                   y="-407.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1"/>
+        </priority>
+      </trans>
+      <trans id="ID28"
+             explicit="false">
+        <posattr x="900.000000"
+                 y="-400.000000"/>
+        <fillattr colour="White"
+                  pattern=""
+                  filled="false"/>
+        <lineattr colour="Black"
+                  thick="1"
+                  type="solid"/>
+        <textattr colour="Black"
+                  bold="false"/>
+        <text>release</text>
+        <box w="40.000000"
+             h="20.000000"/>
+        <binding x="7.200000"
+                 y="-3.000000"/>
+        <cond id="ID27">
+          <posattr x="876.000000"
+                   y="-379.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1">count(s)&gt;=3</text>
+        </cond>
+        <time id="ID1412853570">
+          <posattr x="934.500000"
+                   y="-379.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1"/>
+        </time>
+        <code id="ID1412853571">
+          <posattr x="954.500000"
+                   y="-442.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1"/>
+        </code>
+        <priority id="ID1412853573">
+          <posattr x="842.000000"
+                   y="-407.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1"/>
+        </priority>
+      </trans>
+      <arc id="ID31"
+           orientation="PtoT"
+           order="0">
+        <posattr x="0.000000"
+                 y="0.000000"/>
+        <fillattr colour="White"
+                  pattern=""
+                  filled="false"/>
+        <lineattr colour="Black"
+                  thick="1"
+                  type="solid"/>
+        <textattr colour="Black"
+                  bold="false"/>
+        <arrowattr headsize="1.200000"
+                   currentcyckle="2"/>
+        <transend idref="ID25"/>
+        <placeend idref="ID14"/>
+        <bendpoint id="ID29"
+                   serial="1">
+          <posattr x="580.000000"
+                   y="-260.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+        </bendpoint>
+        <annot id="ID30">
+          <posattr x="640.000000"
+                   y="-216.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1">p</text>
+        </annot>
+      </arc>
+      <arc id="ID34"
+           orientation="TtoP"
+           order="0">
+        <posattr x="0.000000"
+                 y="0.000000"/>
+        <fillattr colour="White"
+                  pattern=""
+                  filled="false"/>
+        <lineattr colour="Black"
+                  thick="1"
+                  type="solid"/>
+        <textattr colour="Black"
+                  bold="false"/>
+        <arrowattr headsize="1.200000"
+                   currentcyckle="2"/>
+        <transend idref="ID25"/>
+        <placeend idref="ID14"/>
+        <bendpoint id="ID32"
+                   serial="1">
+          <posattr x="580.000000"
+                   y="-120.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+        </bendpoint>
+        <annot id="ID33">
+          <posattr x="500.000000"
+                   y="-146.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1">p</text>
+        </annot>
+      </arc>
+      <arc id="ID37"
+           orientation="TtoP"
+           order="0">
+        <posattr x="0.000000"
+                 y="0.000000"/>
+        <fillattr colour="White"
+                  pattern=""
+                  filled="false"/>
+        <lineattr colour="Black"
+                  thick="1"
+                  type="solid"/>
+        <textattr colour="Black"
+                  bold="false"/>
+        <arrowattr headsize="1.200000"
+                   currentcyckle="2"/>
+        <transend idref="ID25"/>
+        <placeend idref="ID18"/>
+        <bendpoint id="ID35"
+                   serial="1">
+          <posattr x="740.000000"
+                   y="-300.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+        </bendpoint>
+        <annot id="ID36">
+          <posattr x="720.000000"
+                   y="-336.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1">(d,p::s)</text>
+        </annot>
+      </arc>
+      <arc id="ID40"
+           orientation="PtoT"
+           order="0">
+        <posattr x="0.000000"
+                 y="0.000000"/>
+        <fillattr colour="White"
+                  pattern=""
+                  filled="false"/>
+        <lineattr colour="Black"
+                  thick="1"
+                  type="solid"/>
+        <textattr colour="Black"
+                  bold="false"/>
+        <arrowattr headsize="1.200000"
+                   currentcyckle="2"/>
+        <transend idref="ID25"/>
+        <placeend idref="ID18"/>
+        <bendpoint id="ID38"
+                   serial="1">
+          <posattr x="660.000000"
+                   y="-300.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+        </bendpoint>
+        <annot id="ID39">
+          <posattr x="680.000000"
+                   y="-236.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1">(d,s)</text>
+        </annot>
+      </arc>
+      <arc id="ID42"
+           orientation="TtoP"
+           order="0">
+        <posattr x="0.000000"
+                 y="0.000000"/>
+        <fillattr colour="White"
+                  pattern=""
+                  filled="false"/>
+        <lineattr colour="Black"
+                  thick="1"
+                  type="solid"/>
+        <textattr colour="Black"
+                  bold="false"/>
+        <arrowattr headsize="1.200000"
+                   currentcyckle="2"/>
+        <transend idref="ID26"/>
+        <placeend idref="ID18"/>
+        <annot id="ID41">
+          <posattr x="620.000000"
+                   y="-386.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1">(d,[])</text>
+        </annot>
+      </arc>
+      <arc id="ID44"
+           orientation="PtoT"
+           order="0">
+        <posattr x="0.000000"
+                 y="0.000000"/>
+        <fillattr colour="White"
+                  pattern=""
+                  filled="false"/>
+        <lineattr colour="Black"
+                  thick="1"
+                  type="solid"/>
+        <textattr colour="Black"
+                  bold="false"/>
+        <arrowattr headsize="1.200000"
+                   currentcyckle="2"/>
+        <transend idref="ID26"/>
+        <placeend idref="ID16"/>
+        <annot id="ID43">
+          <posattr x="466.000000"
+                   y="-386.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1">d</text>
+        </annot>
+      </arc>
+      <arc id="ID47"
+           orientation="PtoT"
+           order="0">
+        <posattr x="0.000000"
+                 y="0.000000"/>
+        <fillattr colour="White"
+                  pattern=""
+                  filled="false"/>
+        <lineattr colour="Black"
+                  thick="1"
+                  type="solid"/>
+        <textattr colour="Black"
+                  bold="false"/>
+        <arrowattr headsize="1.200000"
+                   currentcyckle="2"/>
+        <transend idref="ID26"/>
+        <placeend idref="ID23"/>
+        <bendpoint id="ID45"
+                   serial="1">
+          <posattr x="540.000000"
+                   y="-580.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+        </bendpoint>
+        <annot id="ID46">
+          <posattr x="540.000000"
+                   y="-476.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1">()</text>
+        </annot>
+      </arc>
+      <arc id="ID49"
+           orientation="PtoT"
+           order="0">
+        <posattr x="0.000000"
+                 y="0.000000"/>
+        <fillattr colour="White"
+                  pattern=""
+                  filled="false"/>
+        <lineattr colour="Black"
+                  thick="1"
+                  type="solid"/>
+        <textattr colour="Black"
+                  bold="false"/>
+        <arrowattr headsize="1.200000"
+                   currentcyckle="2"/>
+        <transend idref="ID28"/>
+        <placeend idref="ID18"/>
+        <annot id="ID48">
+          <posattr x="800.000000"
+                   y="-386.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1">(d,s)</text>
+        </annot>
+      </arc>
+      <arc id="ID52"
+           orientation="TtoP"
+           order="0">
+        <posattr x="0.000000"
+                 y="0.000000"/>
+        <fillattr colour="White"
+                  pattern=""
+                  filled="false"/>
+        <lineattr colour="Black"
+                  thick="1"
+                  type="solid"/>
+        <textattr colour="Black"
+                  bold="false"/>
+        <arrowattr headsize="1.200000"
+                   currentcyckle="2"/>
+        <transend idref="ID28"/>
+        <placeend idref="ID23"/>
+        <bendpoint id="ID50"
+                   serial="1">
+          <posattr x="900.000000"
+                   y="-580.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+        </bendpoint>
+        <annot id="ID51">
+          <posattr x="800.000000"
+                   y="-566.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1">()</text>
+        </annot>
+      </arc>
+      <arc id="ID54"
+           orientation="TtoP"
+           order="0">
+        <posattr x="0.000000"
+                 y="0.000000"/>
+        <fillattr colour="White"
+                  pattern=""
+                  filled="false"/>
+        <lineattr colour="Black"
+                  thick="1"
+                  type="solid"/>
+        <textattr colour="Black"
+                  bold="false"/>
+        <arrowattr headsize="1.200000"
+                   currentcyckle="2"/>
+        <transend idref="ID28"/>
+        <placeend idref="ID20"/>
+        <annot id="ID53">
+          <posattr x="970.000000"
+                   y="-386.000000"/>
+          <fillattr colour="White"
+                    pattern="Solid"
+                    filled="false"/>
+          <lineattr colour="Black"
+                    thick="0"
+                    type="Solid"/>
+          <textattr colour="Black"
+                    bold="false"/>
+          <text tool="CPN Tools"
+                version="4.0.1">(d,s)</text>
+        </annot>
+      </arc>
+      <constraints/>
+    </page>
+    <instances>
+      <instance id="ID56"
+                page="ID55"/>
+    </instances>
+    <options>
+      <option name="realtimestamp">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="fair_be">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="global_fairness">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="outputdirectory">
+        <value>
+          <text>&lt;same as model&gt;</text>
+        </value>
+      </option>
+      <option name="extensions.10005.enable">
+        <value>
+          <boolean>true</boolean>
+        </value>
+      </option>
+      <option name="extensions.10002.enable">
+        <value>
+          <boolean>true</boolean>
+        </value>
+      </option>
+      <option name="extensions.10003.enable">
+        <value>
+          <boolean>true</boolean>
+        </value>
+      </option>
+      <option name="extensions.10006.enable">
+        <value>
+          <boolean>true</boolean>
+        </value>
+      </option>
+      <option name="extensions.10001.enable">
+        <value>
+          <boolean>true</boolean>
+        </value>
+      </option>
+      <option name="repavg">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="repciavg">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="repcount">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="repfirstval">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="replastval">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="repmax">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="repmin">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="repssquare">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="repssqdev">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="repstddev">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="repsum">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="repvariance">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="avg">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="ciavg">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="count">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="firstval">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="lastval">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="max">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="min">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="ssquare">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="ssqdev">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="stddev">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="sum">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="variance">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="firstupdate">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="interval">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="lastupdate">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="untimedavg">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="untimedciavg">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="untimedcount">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="untimedfirstval">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="untimedlastval">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="untimedmax">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="untimedmin">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="untimedssquare">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="untimedssqdev">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="untimedstddev">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="untimedsum">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+      <option name="untimedvariance">
+        <value>
+          <boolean>false</boolean>
+        </value>
+      </option>
+    </options>
+    <binders>
+      <cpnbinder id="ID58"
+                 x="508"
+                 y="60"
+                 width="1503"
+                 height="780">
+        <sheets>
+          <cpnsheet id="ID57"
+                    panx="-863.000000"
+                    pany="-405.000000"
+                    zoom="1.000000"
+                    instance="ID56">
+            <zorder>
+              <position value="0"/>
+            </zorder>
+          </cpnsheet>
+        </sheets>
+        <zorder>
+          <position value="0"/>
+        </zorder>
+      </cpnbinder>
+    </binders>
+    <monitorblock name="Monitors"/>
+    <IndexNode expanded="true">
+      <IndexNode expanded="false"/>
+      <IndexNode expanded="false"/>
+      <IndexNode expanded="false">
+        <IndexNode expanded="false"/>
+        <IndexNode expanded="false"/>
+        <IndexNode expanded="false"/>
+        <IndexNode expanded="false"/>
+        <IndexNode expanded="false">
+          <IndexNode expanded="false">
+            <IndexNode expanded="false">
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+            </IndexNode>
+            <IndexNode expanded="false">
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+            </IndexNode>
+          </IndexNode>
+          <IndexNode expanded="false">
+            <IndexNode expanded="false"/>
+            <IndexNode expanded="false"/>
+            <IndexNode expanded="false"/>
+            <IndexNode expanded="false"/>
+            <IndexNode expanded="false"/>
+            <IndexNode expanded="false"/>
+            <IndexNode expanded="false"/>
+            <IndexNode expanded="false"/>
+            <IndexNode expanded="false"/>
+            <IndexNode expanded="false"/>
+            <IndexNode expanded="false"/>
+            <IndexNode expanded="false"/>
+          </IndexNode>
+        </IndexNode>
+        <IndexNode expanded="false">
+          <IndexNode expanded="false"/>
+          <IndexNode expanded="false"/>
+          <IndexNode expanded="false"/>
+          <IndexNode expanded="false"/>
+          <IndexNode expanded="false"/>
+        </IndexNode>
+      </IndexNode>
+      <IndexNode expanded="false"/>
+      <IndexNode expanded="true">
+        <IndexNode expanded="true"/>
+        <IndexNode expanded="false"/>
+        <IndexNode expanded="false"/>
+        <IndexNode expanded="false"/>
+        <IndexNode expanded="false"/>
+        <IndexNode expanded="false"/>
+        <IndexNode expanded="false"/>
+        <IndexNode expanded="false"/>
+        <IndexNode expanded="true"/>
+        <IndexNode expanded="true"/>
+      </IndexNode>
+      <IndexNode expanded="false"/>
+      <IndexNode expanded="true"/>
+    </IndexNode>
+  </cpnet>
 </workspaceElements>
