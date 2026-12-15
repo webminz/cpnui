@@ -415,7 +415,7 @@ in round(#2 p * base) end;</layout>
                   type="Solid"/>
         <textattr colour="Black"
                   bold="false"/>
-        <text></text>
+        <text>grossing_queue</text>
         <ellipse w="60.000000"
                  h="40.000000"/>
         <token x="-10.000000"
@@ -623,7 +623,7 @@ in round(#2 p * base) end;</layout>
                   type="Solid"/>
         <textattr colour="Black"
                   bold="false"/>
-        <text></text>
+        <text>embedding_queue</text>
         <ellipse w="60.000000"
                  h="40.000000"/>
         <token x="-10.000000"
@@ -675,7 +675,7 @@ in round(#2 p * base) end;</layout>
                   type="Solid"/>
         <textattr colour="Black"
                   bold="false"/>
-        <text></text>
+        <text>sectioning_queue</text>
         <ellipse w="60.000000"
                  h="40.000000"/>
         <token x="-10.000000"
@@ -977,7 +977,7 @@ in round(#2 p * base) end;</layout>
         </initmark>
       </place>
       <place id="ID1412701745">
-        <posattr x="727.000000"
+        <posattr x="738.000000"
                  y="-743.000000"/>
         <fillattr colour="White"
                   pattern=""
@@ -987,7 +987,7 @@ in round(#2 p * base) end;</layout>
                   type="Solid"/>
         <textattr colour="Black"
                   bold="false"/>
-        <text></text>
+        <text>micro_q</text>
         <ellipse w="60.000000"
                  h="40.000000"/>
         <token x="-10.000000"
@@ -1000,7 +1000,7 @@ in round(#2 p * base) end;</layout>
                 anchor.vertical="0"/>
         </marking>
         <type id="ID1412701746">
-          <posattr x="767.000000"
+          <posattr x="778.000000"
                    y="-766.000000"/>
           <fillattr colour="White"
                     pattern="Solid"
@@ -1014,7 +1014,7 @@ in round(#2 p * base) end;</layout>
                 version="4.0.1">Case</text>
         </type>
         <initmark id="ID1412701747">
-          <posattr x="783.000000"
+          <posattr x="794.000000"
                    y="-719.000000"/>
           <fillattr colour="White"
                     pattern="Solid"
@@ -3506,7 +3506,7 @@ in round(#2 p * base) end;</layout>
         <transend idref="ID1412713104"/>
         <placeend idref="ID1412701745"/>
         <annot id="ID1412713224">
-          <posattr x="631.000000"
+          <posattr x="637.000000"
                    y="-731.000000"/>
           <fillattr colour="White"
                     pattern="Solid"
@@ -3665,7 +3665,7 @@ in round(#2 p * base) end;</layout>
                    currentcyckle="2"/>
         <transend idref="ID1412718374"/>
         <placeend idref="ID1412717757"/>
-        <annot id="ID1412828411">
+        <annot id="ID1412831520">
           <posattr x="1095.000000"
                    y="379.000000"/>
           <fillattr colour="White"
@@ -3774,9 +3774,9 @@ in round(#2 p * base) end;</layout>
           <textattr colour="Black"
                     bold="false"/>
         </bendpoint>
-        <annot id="ID1412828412">
-          <posattr x="0.000000"
-                   y="0.000000"/>
+        <annot id="ID1412831521">
+          <posattr x="1141.000000"
+                   y="475.000000"/>
           <fillattr colour="White"
                     pattern="Solid"
                     filled="false"/>
@@ -3838,9 +3838,9 @@ in round(#2 p * base) end;</layout>
                    currentcyckle="2"/>
         <transend idref="ID1412408626"/>
         <placeend idref="ID1412723986"/>
-        <annot id="ID1412828413">
-          <posattr x="0.000000"
-                   y="0.000000"/>
+        <annot id="ID1412831522">
+          <posattr x="1415.000000"
+                   y="236.000000"/>
           <fillattr colour="White"
                     pattern="Solid"
                     filled="false"/>
@@ -3883,9 +3883,9 @@ in round(#2 p * base) end;</layout>
           <textattr colour="Black"
                     bold="false"/>
         </bendpoint>
-        <annot id="ID1412828414">
-          <posattr x="0.000000"
-                   y="0.000000"/>
+        <annot id="ID1412831523">
+          <posattr x="1237.000000"
+                   y="539.000000"/>
           <fillattr colour="White"
                     pattern="Solid"
                     filled="false"/>
@@ -3928,9 +3928,9 @@ in round(#2 p * base) end;</layout>
           <textattr colour="Black"
                     bold="false"/>
         </bendpoint>
-        <annot id="ID1412828415">
-          <posattr x="0.000000"
-                   y="0.000000"/>
+        <annot id="ID1412831524">
+          <posattr x="164.000000"
+                   y="207.000000"/>
           <fillattr colour="White"
                     pattern="Solid"
                     filled="false"/>
@@ -3973,9 +3973,9 @@ in round(#2 p * base) end;</layout>
           <textattr colour="Black"
                     bold="false"/>
         </bendpoint>
-        <annot id="ID1412828416">
-          <posattr x="0.000000"
-                   y="0.000000"/>
+        <annot id="ID1412831525">
+          <posattr x="164.000000"
+                   y="207.000000"/>
           <fillattr colour="White"
                     pattern="Solid"
                     filled="false"/>
@@ -4005,7 +4005,7 @@ in round(#2 p * base) end;</layout>
                    currentcyckle="2"/>
         <transend idref="ID1412350446"/>
         <placeend idref="ID1412717757"/>
-        <annot id="ID1412828417">
+        <annot id="ID1412831526">
           <posattr x="793.000000"
                    y="229.000000"/>
           <fillattr colour="White"
@@ -4037,7 +4037,7 @@ in round(#2 p * base) end;</layout>
                    currentcyckle="2"/>
         <transend idref="ID1412350446"/>
         <placeend idref="ID1412717757"/>
-        <annot id="ID1412828418">
+        <annot id="ID1412831527">
           <posattr x="798.000000"
                    y="223.000000"/>
           <fillattr colour="White"
@@ -4069,9 +4069,9 @@ in round(#2 p * base) end;</layout>
                    currentcyckle="2"/>
         <transend idref="ID1412426298"/>
         <placeend idref="ID1412717757"/>
-        <annot id="ID1412828419">
-          <posattr x="0.000000"
-                   y="0.000000"/>
+        <annot id="ID1412831528">
+          <posattr x="1054.000000"
+                   y="208.000000"/>
           <fillattr colour="White"
                     pattern="Solid"
                     filled="false"/>
@@ -4101,9 +4101,9 @@ in round(#2 p * base) end;</layout>
                    currentcyckle="2"/>
         <transend idref="ID1412426298"/>
         <placeend idref="ID1412717757"/>
-        <annot id="ID1412828420">
-          <posattr x="0.000000"
-                   y="0.000000"/>
+        <annot id="ID1412831529">
+          <posattr x="1062.000000"
+                   y="208.000000"/>
           <fillattr colour="White"
                     pattern="Solid"
                     filled="false"/>
@@ -4159,9 +4159,9 @@ in round(#2 p * base) end;</layout>
           <textattr colour="Black"
                     bold="false"/>
         </bendpoint>
-        <annot id="ID1412828421">
-          <posattr x="0.000000"
-                   y="0.000000"/>
+        <annot id="ID1412831530">
+          <posattr x="1693.000000"
+                   y="85.000000"/>
           <fillattr colour="White"
                     pattern="Solid"
                     filled="false"/>
@@ -4217,9 +4217,9 @@ in round(#2 p * base) end;</layout>
           <textattr colour="Black"
                     bold="false"/>
         </bendpoint>
-        <annot id="ID1412828422">
-          <posattr x="0.000000"
-                   y="0.000000"/>
+        <annot id="ID1412831531">
+          <posattr x="1693.000000"
+                   y="85.000000"/>
           <fillattr colour="White"
                     pattern="Solid"
                     filled="false"/>
@@ -4262,9 +4262,9 @@ in round(#2 p * base) end;</layout>
           <textattr colour="Black"
                     bold="false"/>
         </bendpoint>
-        <annot id="ID1412828423">
-          <posattr x="0.000000"
-                   y="0.000000"/>
+        <annot id="ID1412831532">
+          <posattr x="1614.000000"
+                   y="-314.000000"/>
           <fillattr colour="White"
                     pattern="Solid"
                     filled="false"/>
@@ -4294,9 +4294,9 @@ in round(#2 p * base) end;</layout>
                    currentcyckle="2"/>
         <transend idref="ID1412487726"/>
         <placeend idref="ID1412717757"/>
-        <annot id="ID1412828424">
-          <posattr x="0.000000"
-                   y="0.000000"/>
+        <annot id="ID1412831533">
+          <posattr x="1351.000000"
+                   y="2.000000"/>
           <fillattr colour="White"
                     pattern="Solid"
                     filled="false"/>
@@ -4339,9 +4339,9 @@ in round(#2 p * base) end;</layout>
           <textattr colour="Black"
                     bold="false"/>
         </bendpoint>
-        <annot id="ID1412828425">
-          <posattr x="0.000000"
-                   y="0.000000"/>
+        <annot id="ID1412831534">
+          <posattr x="837.000000"
+                   y="-535.000000"/>
           <fillattr colour="White"
                     pattern="Solid"
                     filled="false"/>
@@ -4384,9 +4384,9 @@ in round(#2 p * base) end;</layout>
           <textattr colour="Black"
                     bold="false"/>
         </bendpoint>
-        <annot id="ID1412828426">
-          <posattr x="0.000000"
-                   y="0.000000"/>
+        <annot id="ID1412831535">
+          <posattr x="837.000000"
+                   y="-535.000000"/>
           <fillattr colour="White"
                     pattern="Solid"
                     filled="false"/>
@@ -4416,9 +4416,9 @@ in round(#2 p * base) end;</layout>
                    currentcyckle="2"/>
         <transend idref="ID1412720861"/>
         <placeend idref="ID1412817642"/>
-        <annot id="ID1412828427">
-          <posattr x="0.000000"
-                   y="0.000000"/>
+        <annot id="ID1412831536">
+          <posattr x="492.000000"
+                   y="413.000000"/>
           <fillattr colour="White"
                     pattern="Solid"
                     filled="false"/>
@@ -4512,7 +4512,7 @@ in round(#2 p * base) end;</layout>
                    currentcyckle="2"/>
         <transend idref="ID1412342476"/>
         <placeend idref="ID1412817642"/>
-        <annot id="ID1412828428">
+        <annot id="ID1412831537">
           <posattr x="-116.000000"
                    y="174.000000"/>
           <fillattr colour="White"
@@ -5531,9 +5531,9 @@ in round(#2 p * base) end;</layout>
                    currentcyckle="2"/>
         <transend idref="ID1412803731"/>
         <placeend idref="ID1412788721"/>
-        <annot id="ID1412828429">
-          <posattr x="0.000000"
-                   y="0.000000"/>
+        <annot id="ID1412831538">
+          <posattr x="156.000000"
+                   y="287.000000"/>
           <fillattr colour="White"
                     pattern="Solid"
                     filled="false"/>
@@ -6532,9 +6532,9 @@ in round(#2 p * base) end;</layout>
           <textattr colour="Black"
                     bold="false"/>
         </bendpoint>
-        <annot id="ID1412828430">
-          <posattr x="0.000000"
-                   y="0.000000"/>
+        <annot id="ID1412831539">
+          <posattr x="190.000000"
+                   y="98.000000"/>
           <fillattr colour="White"
                     pattern="Solid"
                     filled="false"/>
@@ -6564,9 +6564,9 @@ in round(#2 p * base) end;</layout>
                    currentcyckle="2"/>
         <transend idref="ID1412670814"/>
         <placeend idref="ID1412737493"/>
-        <annot id="ID1412828431">
-          <posattr x="0.000000"
-                   y="0.000000"/>
+        <annot id="ID1412831540">
+          <posattr x="249.000000"
+                   y="89.000000"/>
           <fillattr colour="White"
                     pattern="Solid"
                     filled="false"/>
@@ -7447,14 +7447,14 @@ in round(#2 p * base) end;</layout>
         </zorder>
       </cpnbinder>
       <cpnbinder id="ID1412766718"
-                 x="206"
-                 y="-23"
+                 x="402"
+                 y="62"
                  width="1982"
                  height="1188">
         <sheets>
           <cpnsheet id="ID1412341550"
-                    panx="-1009.000000"
-                    pany="-194.000000"
+                    panx="-811.000000"
+                    pany="-530.000000"
                     zoom="1.000000"
                     instance="ID1412341222">
             <zorder>
@@ -7466,48 +7466,101 @@ in round(#2 p * base) end;</layout>
           <position value="0"/>
         </zorder>
       </cpnbinder>
-      <cpnbinder id="ID1412829697"
-                 x="1197"
-                 y="411"
-                 width="800"
-                 height="443">
-        <sheets>
-          <cpnsheet id="ID1412829686"
-                    panx="-125.000000"
-                    pany="-3.000000"
-                    zoom="1.000000"
-                    instance="ID1412655369">
-            <zorder>
-              <position value="0"/>
-            </zorder>
-          </cpnsheet>
-        </sheets>
-        <zorder>
-          <position value="0"/>
-        </zorder>
-      </cpnbinder>
-      <cpnbinder id="ID1412831403"
-                 x="759"
-                 y="208"
-                 width="735"
-                 height="510">
-        <sheets>
-          <cpnsheet id="ID1412831386"
-                    panx="37.000000"
-                    pany="109.000000"
-                    zoom="1.000000"
-                    instance="ID2149">
-            <zorder>
-              <position value="0"/>
-            </zorder>
-          </cpnsheet>
-        </sheets>
-        <zorder>
-          <position value="0"/>
-        </zorder>
-      </cpnbinder>
     </binders>
-    <monitorblock name="Monitors"/>
+    <monitorblock name="Monitors">
+      <monitor id="ID1412832704"
+               name="Count_trans_occur_main&apos;microscopy_1"
+               type="6"
+               typedescription="Count transition occurrence data collection"
+               disabled="false">
+        <node idref="ID1412713104"
+              pageinstanceidref="ID1412341222"/>
+        <option name="Logging"
+                value="true"/>
+      </monitor>
+      <monitor id="ID1412832808"
+               name="Count_trans_occur_main&apos;sectioning_1"
+               type="6"
+               typedescription="Count transition occurrence data collection"
+               disabled="false">
+        <node idref="ID1412487726"
+              pageinstanceidref="ID1412341222"/>
+        <option name="Logging"
+                value="true"/>
+      </monitor>
+      <monitor id="ID1412832942"
+               name="Count_trans_occur_main&apos;registration_1"
+               type="6"
+               typedescription="Count transition occurrence data collection"
+               disabled="false">
+        <node idref="ID1412345091"
+              pageinstanceidref="ID1412341222"/>
+        <option name="Logging"
+                value="true"/>
+      </monitor>
+      <monitor id="ID1412833054"
+               name="Marking_size_main&apos;_1"
+               type="0"
+               typedescription="Marking size"
+               disabled="false">
+        <node idref="ID1412661775"
+              pageinstanceidref="ID1412655369"/>
+        <node idref="ID1412349317"
+              pageinstanceidref="ID1412341222"/>
+        <node idref="ID1412345091"
+              pageinstanceidref="ID1412341222"/>
+        <option name="Logging"
+                value="true"/>
+      </monitor>
+      <monitor id="ID1412833741"
+               name="Marking_size_main&apos;embedding_queue_1"
+               type="0"
+               typedescription="Marking size"
+               disabled="false">
+        <node idref="ID1412476140"
+              pageinstanceidref="ID1412341222"/>
+        <node idref="ID1412465912"
+              pageinstanceidref="ID1412341222"/>
+        <node idref="ID1412408626"
+              pageinstanceidref="ID1412341222"/>
+        <option name="Logging"
+                value="true"/>
+      </monitor>
+      <monitor id="ID1412834117"
+               name="Marking_size_main&apos;sectioning_queue_1"
+               type="0"
+               typedescription="Marking size"
+               disabled="false">
+        <node idref="ID1412476140"
+              pageinstanceidref="ID1412341222"/>
+        <node idref="ID1412487726"
+              pageinstanceidref="ID1412341222"/>
+        <node idref="ID1412483814"
+              pageinstanceidref="ID1412341222"/>
+        <option name="Logging"
+                value="true"/>
+      </monitor>
+      <monitor id="ID1412835460"
+               name="Count_trans_occur_main&apos;fin_1"
+               type="6"
+               typedescription="Count transition occurrence data collection"
+               disabled="false">
+        <node idref="ID1412711168"
+              pageinstanceidref="ID1412341222"/>
+        <option name="Logging"
+                value="true"/>
+      </monitor>
+      <monitor id="ID1412835970"
+               name="Marking_size_main&apos;micro_queue_1"
+               type="0"
+               typedescription="Marking size"
+               disabled="false">
+        <node idref="ID1412701745"
+              pageinstanceidref="ID1412341222"/>
+        <option name="Logging"
+                value="true"/>
+      </monitor>
+    </monitorblock>
     <IndexNode expanded="true">
       <IndexNode expanded="false"/>
       <IndexNode expanded="false"/>
@@ -7629,7 +7682,96 @@ in round(#2 p * base) end;</layout>
           <IndexNode expanded="true"/>
         </IndexNode>
       </IndexNode>
-      <IndexNode expanded="false"/>
+      <IndexNode expanded="true">
+        <IndexNode expanded="false">
+          <IndexNode expanded="false">
+            <IndexNode expanded="false"/>
+          </IndexNode>
+          <IndexNode expanded="false">
+            <IndexNode expanded="false">
+              <IndexNode expanded="false"/>
+            </IndexNode>
+          </IndexNode>
+        </IndexNode>
+        <IndexNode expanded="false">
+          <IndexNode expanded="false">
+            <IndexNode expanded="false"/>
+          </IndexNode>
+          <IndexNode expanded="false">
+            <IndexNode expanded="false">
+              <IndexNode expanded="false"/>
+            </IndexNode>
+          </IndexNode>
+        </IndexNode>
+        <IndexNode expanded="false">
+          <IndexNode expanded="false">
+            <IndexNode expanded="false"/>
+          </IndexNode>
+          <IndexNode expanded="false">
+            <IndexNode expanded="false">
+              <IndexNode expanded="false"/>
+            </IndexNode>
+          </IndexNode>
+        </IndexNode>
+        <IndexNode expanded="false">
+          <IndexNode expanded="false">
+            <IndexNode expanded="false"/>
+          </IndexNode>
+          <IndexNode expanded="false">
+            <IndexNode expanded="false">
+              <IndexNode expanded="false"/>
+            </IndexNode>
+            <IndexNode expanded="false">
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+            </IndexNode>
+          </IndexNode>
+        </IndexNode>
+        <IndexNode expanded="false">
+          <IndexNode expanded="false">
+            <IndexNode expanded="false"/>
+          </IndexNode>
+          <IndexNode expanded="false">
+            <IndexNode expanded="false">
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+            </IndexNode>
+          </IndexNode>
+        </IndexNode>
+        <IndexNode expanded="false">
+          <IndexNode expanded="false">
+            <IndexNode expanded="false"/>
+          </IndexNode>
+          <IndexNode expanded="false">
+            <IndexNode expanded="false">
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+              <IndexNode expanded="false"/>
+            </IndexNode>
+          </IndexNode>
+        </IndexNode>
+        <IndexNode expanded="false">
+          <IndexNode expanded="false">
+            <IndexNode expanded="false"/>
+          </IndexNode>
+          <IndexNode expanded="false">
+            <IndexNode expanded="false">
+              <IndexNode expanded="false"/>
+            </IndexNode>
+          </IndexNode>
+        </IndexNode>
+        <IndexNode expanded="false">
+          <IndexNode expanded="false">
+            <IndexNode expanded="false"/>
+          </IndexNode>
+          <IndexNode expanded="false">
+            <IndexNode expanded="true">
+              <IndexNode expanded="false"/>
+            </IndexNode>
+          </IndexNode>
+        </IndexNode>
+      </IndexNode>
       <IndexNode expanded="true">
         <IndexNode expanded="true"/>
         <IndexNode expanded="true"/>
